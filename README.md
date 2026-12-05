@@ -1,8 +1,8 @@
 ## Hi, I'm Hatef Khodkar
 
-**Senior Front End Developer · Angular / TypeScript** · Dubai, UAE
+**AI-Native Full-Stack Engineer · Angular / TypeScript / Python (FastAPI)** · Dubai, UAE
 
-I build fast, clean and maintainable web applications with Angular. 7+ years of experience shipping enterprise products in healthcare and logistics: clinical data capture platforms, dynamic form builders, dashboards, admin panels and real-time apps. **Available for freelance work.**
+I build web products end to end, and I build them AI-first. 7+ years of experience shipping enterprise products in healthcare and logistics: clinical data capture platforms, dynamic form builders, dashboards, admin panels and real-time apps. For the last two years Claude Code, Cursor and Copilot have been part of how I design, code, test and review every day. **Available for freelance work.**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-hkhodkar.github.io-4f46e5?style=for-the-badge)](https://hkhodkar.github.io)
 [![CV](https://img.shields.io/badge/Download-CV-0ea5e9?style=for-the-badge)](https://hkhodkar.github.io/Hatef-Khodkar-CV.pdf)
@@ -11,12 +11,13 @@ I build fast, clean and maintainable web applications with Angular. 7+ years of 
 
 ### What I can build for you
 
-- Angular web apps, dashboards and admin panels (Angular 11 to 21, Signals, NgRx, RxJS)
-- Complex dynamic forms, form builders and multi-step workflows
-- AngularJS to Angular migrations and Angular version upgrades
-- SSR, SEO and performance improvements
-- Full-stack features with Angular + Python (FastAPI)
-- Automated tests with Playwright, Cypress, Jasmine and Vitest
+- Full-stack web apps and MVPs: Angular or React front end, Python (FastAPI) back end, auth, tests and deployment
+- Fixing and finishing apps that were started with AI tools (Cursor, Lovable, Bolt, v0)
+- AI automations and agents built on Claude Code and MCP tools
+- Claude Code setup for teams: reusable skills, project rules and hooks
+- Dashboards, admin panels, complex dynamic forms and multi-step workflows (Angular 11 to 21, Signals, NgRx, RxJS)
+- AngularJS to Angular migrations, version upgrades, SSR and performance improvements
+- Automated tests with Playwright, Cypress, pytest and Vitest
 
 ### Featured projects
 
@@ -54,7 +55,12 @@ I build fast, clean and maintainable web applications with Angular. 7+ years of 
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white)
+![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white)
+![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat-square)
+![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-24292F?style=flat-square&logo=githubcopilot&logoColor=white)
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
 ![Cypress](https://img.shields.io/badge/Cypress-17202C?style=flat-square&logo=cypress&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
